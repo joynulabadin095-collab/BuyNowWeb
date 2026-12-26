@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
 Disallow: /thanks.html
+
+Sitemap: https://joynulabadin095-collab.github.io/BuyNowWeb/sitemap.xml
