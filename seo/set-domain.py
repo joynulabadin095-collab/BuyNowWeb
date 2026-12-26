@@ -10,7 +10,7 @@ today = datetime.date.today().isoformat()
 urls = []
 for f in sorted(glob.glob("*.html")):
     s = open(f, encoding="utf-8").read()
-    if 'content="noindex"' in s:
+    if f.startswith("google") or 'content="noindex"' in s:
         continue
     page = "" if f == "index.html" else f
     url = f"{base}/{page}"
